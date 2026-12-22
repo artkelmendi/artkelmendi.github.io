@@ -18,29 +18,29 @@ window.PEJA = {
 
   showcase: [
     { name: ["Gaming", "Gaming"], color: "navy",
-      title: ["Për lojë pa ngecje.", "Play without the lag."],
-      text: ["PC, laptopë dhe monitorë për gaming.", "Gaming PCs, laptops and monitors."],
+      title: ["Gaming PC dhe laptopë", "Gaming PCs and laptops"],
+      text: ["Kompjuterë, laptopë dhe monitorë për lojëra.", "Computers, laptops and monitors for games."],
       want: ["diçka për gaming", "something for gaming"],
       photos: [["gaming-i9.webp", "72% 50%"], ["bundle.webp", "50% 38%"], ["loq.webp", "50% 34%"]],
       thumb: ["gaming-i9.webp", "60% 42%"] },
 
     { name: ["Laptopë", "Laptops"], color: "blue",
-      title: ["Laptopë për punë e shkollë.", "Laptops for work and school."],
-      text: ["Dell, HP dhe Lenovo, të gatshëm për përdorim.", "Dell, HP and Lenovo, ready to use."],
+      title: ["Laptopë për punë dhe shkollë", "Laptops for work and school"],
+      text: ["Modele nga Dell, HP dhe Lenovo.", "Models from Dell, HP and Lenovo."],
       want: ["një laptop", "a laptop"],
       photos: [["dell-pro-16.webp", "50% 62%"], ["x360.webp", "50% 62%"], ["latitude.webp", "50% 42%"]],
       thumb: ["thinkbook.webp", "60% 30%"] },
 
     { name: ["Apple", "Apple"], color: "light",
-      title: ["MacBook, Air ose Pro.", "MacBook, Air or Pro."],
-      text: ["Të lehtë për rrugë, të fortë për punë.", "Light on the road, strong at work."],
+      title: ["MacBook Air dhe Pro", "MacBook Air and Pro"],
+      text: ["Për punë, studime dhe përdorim të përditshëm.", "For work, studies and everyday use."],
       want: ["një MacBook", "a MacBook"],
       photos: [["macbook-pro.webp", "62% 50%"], ["macbook-air.webp", "50% 60%"]],
       thumb: ["macbook-air.webp", "50% 34%"] },
 
     { name: ["Pajisje", "Accessories"], color: "yellow",
-      title: ["Pajisjet që e plotësojnë tavolinën.", "The gear that completes your desk."],
-      text: ["Tastiera, monitorë dhe pajisje të tjera.", "Keyboards, monitors and other gear."],
+      title: ["Tastiera, monitorë dhe pajisje", "Keyboards, monitors and accessories"],
+      text: ["Na shkruaj çka të duhet.", "Tell us what you need."],
       want: ["pajisje për kompjuter", "computer accessories"],
       photos: [["logitech.webp", "50% 58%"]],
       thumb: ["logitech.webp", "60% 55%"] }

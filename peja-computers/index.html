@@ -10,11 +10,11 @@
 <meta property="og:description" content="Shesim, blejmë dhe servisojmë laptopë e PC në Pejë.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://artkelmendi.github.io/peja-computers/">
-<meta property="og:image" content="https://artkelmendi.github.io/peja-computers/assets/og.jpg">
+<meta property="og:image" content="https://artkelmendi.github.io/peja-computers/assets/og.jpg?v=2">
 <link rel="canonical" href="https://artkelmendi.github.io/peja-computers/">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script>
 /* the opening plays on a normal visit; not on #links and not for people who ask for less motion */
 if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('opening');
@@ -24,7 +24,7 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
 </script>
 </head>
 <body>
-<a class="skip" href="#vitrina" data-en="Skip to the showcase">Kalo te vitrina</a>
+<a class="skip" href="#kompjutere" data-en="Skip to computers">Kalo te kompjuterët</a>
 
 <!-- OPENING: the badge builds itself, then its laptop screen grows into the page -->
 <div class="open" id="open" aria-hidden="true">
@@ -58,7 +58,7 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
     <span class="brand-text"><b>PEJA</b><span>COMPUTERS</span></span>
   </a>
   <nav aria-label="Menyja">
-    <a href="#vitrina" data-en="Showcase">Vitrina</a>
+    <a href="#kompjutere" data-en="Computers">Kompjuterë</a>
     <a href="#servisi" data-en="Repairs">Servisi</a>
     <a href="#dyqani" data-en="The shop">Dyqani</a>
   </nav>
@@ -76,46 +76,46 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
       <canvas id="pc" aria-hidden="true"></canvas>
 
       <div class="copy copy-a" id="copyA">
-        <h1 id="h1" data-en="&lt;span&gt;Your computer,&lt;/span&gt; &lt;span&gt;in good&lt;/span&gt; &lt;span&gt;hands.&lt;/span&gt;"><span>Kompjuteri yt,</span> <span>në duar</span> <span>të mira.</span></h1>
-        <p data-en="We sell, buy and repair laptops and PCs in Peja. If you are in town, we come to you.">Shesim, blejmë dhe servisojmë laptopë e PC në Pejë. Nëse je në qytet, vijmë te ti.</p>
+        <h1 id="h1" data-en="&lt;span&gt;Laptops, PCs&lt;/span&gt; &lt;span&gt;and repairs&lt;/span&gt; &lt;span&gt;in Peja.&lt;/span&gt;"><span>Laptopë, PC</span> <span>dhe servisim</span> <span>në Pejë.</span></h1>
+        <p data-en="We sell, buy and repair laptops and computers. Within the city we also come to your home.">Shesim, blejmë dhe rregullojmë laptopë e kompjuterë. Brenda qytetit vijmë edhe në shtëpi.</p>
         <div class="row">
-          <a class="btn btn-y" href="#vitrina" data-en="See the showcase">Shiko vitrinën</a>
-          <a class="btn btn-line" href="#servisi" data-en="I have a problem">Kam një problem</a>
+          <a class="btn btn-y" href="#kompjutere" data-en="See the computers">Shiko kompjuterët</a>
+          <a class="btn btn-line" href="#servisi" data-en="Request a repair">Kërko servisim</a>
         </div>
       </div>
 
       <div class="copy copy-b" id="copyB">
-        <h2 data-en="We don't sell closed boxes.">Nuk shesim kuti të mbyllura.</h2>
-        <p data-en="A gaming PC from our shop, piece by piece.">Një gaming PC nga dyqani ynë, pjesë për pjesë.</p>
+        <h2 data-en="What is inside a PC?">Çka ka brenda një PC?</h2>
+        <p data-en="The main parts of a gaming PC.">Pjesët kryesore të një gaming PC-je.</p>
       </div>
 
       <svg class="leaders" id="leaders" aria-hidden="true"></svg>
       <ul class="parts" id="parts">
-        <li data-part="cpu"><b data-en="Processor">Procesori</b><span data-en="The brain of the computer">Truri i kompjuterit</span></li>
-        <li data-part="cooler"><b data-en="Liquid cooling">Ftohja me lëng</b><span data-en="Keeps it cool">E mban të freskët</span></li>
-        <li data-part="ram"><b data-en="RAM">Memoria RAM</b><span data-en="Many things at once">Shumë punë njëherësh</span></li>
-        <li data-part="gpu"><b data-en="Graphics card">Kartela grafike</b><span data-en="Picture and games">Pamja dhe lojërat</span></li>
-        <li data-part="ssd"><b data-en="NVMe drive">Disku NVMe</b><span data-en="Starts in seconds">Ndizet për sekonda</span></li>
-        <li data-part="psu"><b data-en="Power supply">Furnizimi me rrymë</b><span data-en="Steady power">Rrymë e qëndrueshme</span></li>
-        <li data-part="chassis"><b data-en="The case">Kutia</b><span data-en="Holds it all together">I mban të gjitha bashkë</span></li>
+        <li data-part="cpu"><b data-en="Processor">Procesori</b><span data-en="Sets the speed">Përcakton shpejtësinë</span></li>
+        <li data-part="cooler"><b data-en="Liquid cooling">Ftohja me lëng</b><span data-en="Lowers the temperature">Ul temperaturën</span></li>
+        <li data-part="ram"><b data-en="RAM">Memoria RAM</b><span data-en="For many programs at once">Për shumë programe njëherësh</span></li>
+        <li data-part="gpu"><b data-en="Graphics card">Kartela grafike</b><span data-en="For games and graphics">Për lojëra dhe grafikë</span></li>
+        <li data-part="ssd"><b data-en="NVMe drive">Disku NVMe</b><span data-en="Stores the system and your data">Ruan sistemin dhe të dhënat</span></li>
+        <li data-part="psu"><b data-en="Power supply">Furnizimi me rrymë</b><span data-en="Powers every part">Furnizon të gjitha pjesët</span></li>
+        <li data-part="chassis"><b data-en="The case">Kutia</b><span data-en="Protects the parts">Mbron pjesët</span></li>
       </ul>
 
       <div class="copy copy-c" id="copyC">
-        <h2 data-en="And back together.">Dhe prapë bashkë.</h2>
-        <p data-en="We treat your device the same way: we open it, find the problem and close it ready to work.">Kështu e trajtojmë edhe pajisjen tënde: e hapim, e gjejmë problemin dhe e mbyllim gati për punë.</p>
+        <h2 data-en="Need a repair?">Ke nevojë për servisim?</h2>
+        <p data-en="We check your laptop or PC, tell you what the problem is and fix it.">E kontrollojmë laptopin ose PC-në, të tregojmë cili është problemi dhe e rregullojmë.</p>
         <div class="row">
-          <a class="btn btn-y" href="#servisi" data-en="I have a problem">Kam një problem</a>
-          <a class="btn btn-line" href="#vitrina" data-en="See the showcase">Shiko vitrinën</a>
+          <a class="btn btn-y" href="#servisi" data-en="Request a repair">Kërko servisim</a>
+          <a class="btn btn-line" href="#kompjutere" data-en="See the computers">Shiko kompjuterët</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- SHOWCASE: the slides come from showcase.js -->
-  <section class="shop" id="vitrina" aria-labelledby="h-shop">
+  <section class="shop" id="kompjutere" aria-labelledby="h-shop">
     <div class="shop-head">
-      <h2 id="h-shop" data-en="In our window">Në vitrinën tonë</h2>
-      <p data-en="A look at what passes through the shop. It changes often, so tell us what you are looking for.">Pak nga ajo që kalon nëpër dyqan. Ndërron shpesh, prandaj na trego çka po kërkon.</p>
+      <h2 id="h-shop" data-en="Laptops, PCs and accessories">Laptopë, PC dhe pajisje</h2>
+      <p data-en="Some of the models we have had in the shop. For current stock, write to us.">Disa nga modelet që kemi pasur në dyqan. Për stokun aktual, na shkruaj.</p>
     </div>
     <div class="show" id="show" role="region" aria-roledescription="carousel" aria-labelledby="h-shop">
       <div class="frame" id="frame"></div>
@@ -135,8 +135,8 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
   <section class="fix" id="servisi" aria-labelledby="h-fix">
     <div class="fix-top">
       <div class="fix-form">
-        <h2 id="h-fix" data-en="Computer trouble?">Probleme me kompjuterin?</h2>
-        <p class="lead" data-en="Choose what is going on and the message writes itself. You just send it.">Zgjidh çka po ndodh dhe mesazhi shkruhet vetë. Ti vetëm dërgoje.</p>
+        <h2 id="h-fix" data-en="Problem with your computer?">Ke problem me kompjuterin?</h2>
+        <p class="lead" data-en="Choose the problem and send us the message.">Zgjidh problemin dhe na e dërgo mesazhin.</p>
 
         <div class="seg" role="group" id="device" aria-label="Pajisja">
           <button type="button" data-v="laptop" aria-pressed="true">Laptop</button>
@@ -164,24 +164,24 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
       </svg>
       <span class="rider" id="rider" aria-hidden="true"><svg><use href="#mark"/></svg></span>
       <ol>
-        <li><h3 data-en="Call us">Na telefono</h3><p data-en="Tell us what is not working.">Na trego çka nuk po punon.</p></li>
+        <li><h3 data-en="Call us">Na telefono</h3><p data-en="Tell us what the problem is.">Na trego cili është problemi.</p></li>
         <li><h3 data-en="We come to you">Vijmë te ti</h3><p data-en="At home or at the office, in Peja city only.">Në shtëpi ose në zyrë, vetëm në qytetin e Pejës.</p></li>
-        <li><h3 data-en="Device ready">Pajisja gati</h3><p data-en="We bring it back ready to work.">Ta kthejmë gati për punë.</p></li>
+        <li><h3 data-en="We fix it">E rregullojmë</h3><p data-en="You get your device back repaired.">Ta kthejmë pajisjen të rregulluar.</p></li>
       </ol>
     </div>
 
     <ul class="work" id="work">
-      <li><h3 data-en="Repairs">Servisim</h3><p data-en="We find the problem and fix it.">Gjejmë problemin dhe e ndreqim.</p></li>
-      <li><h3 data-en="Maintenance">Mirëmbajtje</h3><p data-en="Check-ups that make your device last longer.">Kontroll i rregullt, që pajisja të zgjasë.</p></li>
-      <li><h3 data-en="Reinstall">Formatizim</h3><p data-en="A fresh, clean system.">Sistem i ri dhe i pastër.</p></li>
-      <li><h3 data-en="Security">Siguri</h3><p data-en="Protection for your computer and your data.">Mbrojtje për kompjuterin dhe të dhënat e tua.</p></li>
-      <li><h3 data-en="Buying">Blerje</h3><p data-en="Have a laptop you don't use? Tell us the model.">Ke një laptop që s’e përdor? Na trego modelin.</p></li>
+      <li><h3 data-en="Repairs">Servisim</h3><p data-en="Laptop and computer repairs.">Riparim i laptopëve dhe kompjuterëve.</p></li>
+      <li><h3 data-en="Maintenance">Mirëmbajtje</h3><p data-en="Regular check-ups for your device.">Kontroll i rregullt i pajisjes.</p></li>
+      <li><h3 data-en="Reinstall">Formatizim</h3><p data-en="A fresh system installation.">Instalim i sistemit nga fillimi.</p></li>
+      <li><h3 data-en="Security">Siguri</h3><p data-en="Protection for your computer and data.">Mbrojtje e kompjuterit dhe e të dhënave.</p></li>
+      <li><h3 data-en="Buying">Blerje</h3><p data-en="We buy used laptops. Send us the model.">Blejmë laptopë të përdorur. Na dërgo modelin.</p></li>
     </ul>
   </section>
 
   <!-- CONTACT -->
   <section class="visit" id="dyqani" aria-labelledby="h-visit">
-    <h2 id="h-visit" data-en="Find us on the hospital road.">Na gjen te rruga e spitalit.</h2>
+    <h2 id="h-visit" data-en="We are on the hospital road.">Jemi te rruga e spitalit.</h2>
     <div class="visit-grid">
       <div>
         <p class="addr">Rruga Wesley Clark<br>Pejë, Kosovë</p>
@@ -202,7 +202,7 @@ if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="showcase.js"></script>
-<script src="assets/main.js"></script>
+<script src="showcase.js?v=2"></script>
+<script src="assets/main.js?v=2"></script>
 </body>
 </html>
