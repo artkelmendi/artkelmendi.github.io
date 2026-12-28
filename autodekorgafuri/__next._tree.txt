@@ -3,4 +3,4 @@
 :HL["/autodekorgafuri/_next/static/media/7309d5682ef03964-s.p.0z0hpjmp_9hhf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(shop)","h":32,"c":"$Q2"}]]
-0:{"b":"K1yNPsRbzb6MpxEXB5Yuu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"aZHWXYFKwE54u2xKJOV1r","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
